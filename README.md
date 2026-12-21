@@ -1,6 +1,6 @@
-# Student Coursework Management App
+# Student Coursework Management Web App
 
-A full-stack MERN app for organizing coursework. Create tasks with a title and description, view them in one list, and update their status as work progresses.
+A full-stack MERN web app for managing student coursework, built with MongoDB, Express, React, and Node.js. Students can create, view, edit, and delete coursework tasks and track their progress by updating each task’s status.
 
 [View the project showcase on LinkedIn](https://lnkd.in/p/gkeA4sVk)
 
