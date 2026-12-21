@@ -16,11 +16,13 @@ app.use(cors({
 
 app.use('/api/task', Taskrouter)
 
-mongoose.connect(process.env.MONGODB_CONN).then(() => {
+try {
+    await mongoose.connect(process.env.MONGODB_CONN)
     console.log('Database connected.')
-}).catch(err => console.log('Database connection failed.', err))
-
-
-app.listen(PORT, ()=>{
-    console.log('Server running on port : ', PORT);
-})
+    app.listen(PORT, () => {
+        console.log('Server running on port : ', PORT)
+    })
+} catch (error) {
+    console.error('Database connection failed.', error)
+    process.exitCode = 1
+}
